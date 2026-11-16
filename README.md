@@ -1,6 +1,20 @@
 # Hi, I'm Michael
 
-Software Engineer focused on AI/ML — building production ML systems with a focus on healthcare data, LLMs, and deep learning. Currently at XponentL (Genpact) and finishing an M.S. in Data Science at UVA.
+Software Engineer focused on AI/ML — building production ML systems with a focus on healthcare data, LLMs, and deep learning. M.S. in Data Science from the University of Virginia.
+
+## Featured Project
+
+### [Automated Glaucoma Screening Using AI-Enhanced Ophthalmoscopy](https://github.com/Rjashby1/Automated-Glaucoma-Screening-Using-AI-Enhanced-Ophthalmoscopy)
+
+My UVA M.S. in Data Science capstone, developed with a four-person team in collaboration with the UVA Department of Ophthalmology. We built a PyTorch pipeline to segment the optic disc and cup in retinal fundus images, estimate the vertical cup-to-disc ratio, and evaluate transfer from public datasets to clinical images.
+
+- Compared **U-Net, U-Net++, and DeepLabV3+** across **3,358 public images**, selecting U-Net++ with a ResNet-18 encoder.
+- Improved public test mean foreground Dice from **0.818 to 0.842** through data augmentation and extended training.
+- Evaluated the public-to-clinical domain gap and hybrid training; clinical adaptation improved patient-weighted Dice from **0.265 to 0.330** while preserving public-data performance.
+
+**[Code & research paper](https://github.com/Rjashby1/Automated-Glaucoma-Screening-Using-AI-Enhanced-Ophthalmoscopy) · [Interactive demo](https://huggingface.co/spaces/tyhob/Automated-Glaucoma-Screening-Using-AI-Enhanced-Ophthalmoscopy) · [Results dashboard](https://rjashby1.github.io/Automated-Glaucoma-Screening-Using-AI-Enhanced-Ophthalmoscopy/)**
+
+*Research prototype for segmentation and structural measurements; not a diagnostic tool.*
 
 ## Projects
 
